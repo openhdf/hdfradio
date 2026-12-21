@@ -1,3 +1,9 @@
+v2.28.2:
+- lrclib.net added as backup for searching song lyrics
+- removed genius.com
+- added new selection graphics for virtual keyboard
+- some small changes
+
 v2.28.1:
 - Shoutcast stream identification improved
 - some small changes and fixes
