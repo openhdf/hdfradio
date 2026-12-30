@@ -1,6 +1,6 @@
 #NAME HDF Radio Streams
 #SERVICE 1:64:1:0:0:0:0:0:0:0:
-#DESCRIPTION Update 11.11.2026 18:06 by Team www.hdfreaks.cc
+#DESCRIPTION Update 30.12.2026 18:06 by Team www.hdfreaks.cc
 #SERVICE 1:64:D:0:0:0:0:0:0:0:
 #DESCRIPTION DELUXE MUSIC
 #SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//regiocast.streamabc.net/regc-deluxelounge1592295-aacplus-64-5676935
@@ -6069,8 +6069,16 @@
 #DESCRIPTION Sublime Sunday Chill
 #SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//127.0.0.1/hdfradio
 #DESCRIPTION ------ Radio Mix NL ------
-#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//27823.live.streamtheworld.com/100PNL_AAC.aac
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//20103.live.streamtheworld.com/100PNL_AAC.aac
 #DESCRIPTION 100% NL
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//29033.live.streamtheworld.com/WEB02_AAC.aac
+#DESCRIPTION 100% NL Non-stop
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//28983.live.streamtheworld.com/WEB01_AAC.aac
+#DESCRIPTION 100% NL Feest
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//22333.live.streamtheworld.com/WEB03_AAC.aac
+#DESCRIPTION 100% NL '70s & '80s
+#SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//28553.live.streamtheworld.com/WEB04_AAC.aac
+#DESCRIPTION 100% NL '90s & '00s
 #SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//2fm.nl/webstream//main
 #DESCRIPTION 2FM
 #SERVICE 4097:0:2:0:0:0:0:0:0:0:https%3a//2fm.nl/webstream//retro
